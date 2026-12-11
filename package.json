@@ -27,19 +27,19 @@
   "dependencies": {
     "azure-devops-extension-api": "5.281.0",
     "azure-devops-extension-sdk": "5.0.0",
-    "azure-devops-ui": "2.282.0",
+    "azure-devops-ui": "2.283.0",
     "react": "16.14.0",
     "react-dom": "16.14.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@testing-library/react": "12.1.5",
     "@types/node": "24.19.4",
     "@types/react": "16.14.70",
     "@types/react-dom": "16.9.25",
     "axe-core": "4.14.1",
     "css-loader": "7.1.5",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "html-webpack-plugin": "5.6.8",
     "jsdom": "31.0.1",
     "style-loader": "4.0.0",
