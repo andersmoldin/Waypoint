@@ -70,7 +70,6 @@ These are settings only the owner can change. The commands are in [`docs/publice
 | Id | Severity | What |
 | --- | --- | --- |
 | ADO-11, ASVS-6 | Low | Make the security scans required for a merge, decided by the owner on 2026-11-06. The same command also requires the browser checks. |
-| ADO-11 | Low | Dependabot's job for the pinned Semgrep image fails (`dependency_file_not_supported`), so that image is not updated by itself. It affects only what the scan finds. A separate task. |
 
 ## Looked at, nothing to change
 

@@ -2,6 +2,8 @@
 # 1. Files that define how this repo is checked, so an agent cannot change its own checks.
 /.github/   @andersmoldin
 /VISION.md  @andersmoldin
+# The Semgrep version that security.yml runs; Dependabot proposes its updates.
+/tools/semgrep/ @andersmoldin
 
 # 2. Code that runs with the owner's credentials.
 # The publishing workflows run these: they decide whether and which version is released,
