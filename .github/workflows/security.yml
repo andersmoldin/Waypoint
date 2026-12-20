@@ -44,7 +44,7 @@ jobs:
         with:
           persist-credentials: false
       # The image is pinned in a Dockerfile because Dependabot cannot update a workflow's container.
-      - run: docker build --tag semgrep .github/semgrep
+      - run: docker build --tag semgrep tools/semgrep
       - run: >-
           docker run --rm --volume "${PWD}:/src" semgrep semgrep scan
           --metrics=off
