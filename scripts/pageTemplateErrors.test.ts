@@ -36,7 +36,8 @@ describe("building a page whose template fails", () => {
   // A failing template is the only time the build runs pretty-error, and through it renderkid, htmlparser2 and css-select.
   // html-webpack-plugin falls back to the bare error when pretty-error itself throws, so the message alone would show up
   // even if they were broken. Only pretty-error's own layout, the error indented under its heading, shows that it ran.
-  it("reports the template's own message, laid out by pretty-error", async () => {
+  // A real webpack build takes about a second alone, and went past the default 5 seconds while every test file ran at once.
+  it("reports the template's own message, laid out by pretty-error", { timeout: 30_000 }, async () => {
     const stats = await build();
 
     const errors = stats.toJson({ all: false, errors: true }).errors?.map(({ message }) => message);
