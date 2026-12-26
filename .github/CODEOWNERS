@@ -21,3 +21,10 @@
 /package-lock.json      @andersmoldin
 # Turns off install scripts for every npm ci: in CI, in the publishing workflows and on the owner's computer.
 /.npmrc                 @andersmoldin
+
+# 3. Instruction files the PR reviewer and coding agents load as rules. A merged change here becomes
+# a rule in every later review. No leading slash: these match at any depth.
+AGENTS.md       @andersmoldin
+CLAUDE.md       @andersmoldin
+CLAUDE.local.md @andersmoldin
+.claude/        @andersmoldin
