@@ -22,7 +22,11 @@
       "azure-devops-extension-sdk": "$azure-devops-extension-sdk"
     },
     "minimatch": "^11.0.1",
-    "glob": "^14.0.2"
+    "glob": "^14.0.2",
+    "renderkid": {
+      "css-select": "^7.0.0",
+      "htmlparser2": "^12.0.0"
+    }
   },
   "dependencies": {
     "azure-devops-extension-api": "5.281.0",
